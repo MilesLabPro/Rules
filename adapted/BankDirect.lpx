@@ -1,7 +1,7 @@
 #!name = 银行金融直连
 #!desc = 支付宝、蚂蚁银行、汇丰、恒生、中银香港、众安银行、盈透证券等境外银行券商，以及国内主要银行域名走直连，避免走代理触发风控
-#!author = Miles[https://github.com/HMT-pro]
-#!icon = https://cdn.jsdelivr.net/gh/HMT-pro/Rules@main/adapted/icons/BankDirect.png
+#!author = Miles[https://github.com/MilesLabPro]
+#!icon = https://cdn.jsdelivr.net/gh/MilesLabPro/Rules@main/adapted/icons/BankDirect.png
 #!tag = 直连
 
 [Rule]
