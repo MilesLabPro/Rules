@@ -15,4 +15,4 @@ FreeCodeNotify = switch,true,tag=开启通知,desc=关掉就只写日志、不�
 FreeCodeHideLink = switch,false,tag=隐藏兑换链接,desc=开启后通知里只显示兑换码，不显示兑换链接
 
 [Script]
-cron "0 8 * * *" script-path=https://gist.githubusercontent.com/HMT-pro/cb397bb66f5017c4140395f45853a0ab/raw/6e815cefc54da421ef5cc087458ee26040bc596e/free_codes_loon.js, tag=免费码速报, argument=[{FreeCodeLimit},{FreeCodeSource},{FreeCodeSort},{FreeCodePlatform},{FreeCodeMinRemain},{FreeCodeChunk},{FreeCodeNotify},{FreeCodeHideLink}]
+cron "0 8 * * *" script-path=https://gist.githubusercontent.com/MilesLabPro/cb397bb66f5017c4140395f45853a0ab/raw/6e815cefc54da421ef5cc087458ee26040bc596e/free_codes_loon.js, tag=免费码速报, argument=[{FreeCodeLimit},{FreeCodeSource},{FreeCodeSort},{FreeCodePlatform},{FreeCodeMinRemain},{FreeCodeChunk},{FreeCodeNotify},{FreeCodeHideLink}]
